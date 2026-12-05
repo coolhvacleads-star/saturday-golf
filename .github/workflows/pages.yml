@@ -30,6 +30,8 @@ jobs:
               pathlib.Path("_site/" + name).write_bytes(base64.b64decode(raw))
           PY
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
